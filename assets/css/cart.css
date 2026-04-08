@@ -1,0 +1,14 @@
+/* assets/css/cart.css */
+.cart-item {
+    transition: all 0.3s ease;
+}
+.cart-item:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.remove-btn {
+    color: #dc3545;
+    cursor: pointer;
+}
+.remove-btn:hover {
+    color: #bb2d3b;
+}

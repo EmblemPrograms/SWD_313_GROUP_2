@@ -1,0 +1,22 @@
+/* assets/css/homepage.css */
+.course-card {
+    transition: all 0.3s ease;
+}
+.course-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+}
+.rating {
+    color: #ffc107;
+}
+.category-card {
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 1.3rem;
+    border-radius: 12px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+}

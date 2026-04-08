@@ -1,0 +1,26 @@
+/* assets/css/player.css */
+#playlist .list-group-item {
+    background-color: #212529;
+    color: white;
+    border-left: 3px solid transparent;
+    transition: all 0.3s ease;
+}
+#playlist .list-group-item:hover {
+    background-color: #343a40;
+}
+#playlist .list-group-item.active {
+    background-color: #0d6efd;
+    border-left-color: #0d6efd;
+}
+#playlist .lesson-number {
+    width: 28px;
+    height: 28px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 0.9rem;
+}
+.video-completed {
+    color: #198754 !important;
+}

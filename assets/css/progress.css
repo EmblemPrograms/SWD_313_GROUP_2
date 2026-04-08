@@ -1,0 +1,15 @@
+/* assets/css/progress.css */
+.progress-card {
+    transition: all 0.3s ease;
+}
+.progress-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12) !important;
+}
+.progress-bar {
+    transition: width 0.6s ease;
+}
+.lesson-list {
+    max-height: 300px;
+    overflow-y: auto;
+}

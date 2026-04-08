@@ -1,0 +1,827 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Complete Web Development Bootcamp 2026",
+      "instructor": "Dr. Adebayo Olawale",
+      "instructorAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+      "price": 12900,
+      "rating": 4.8,
+      "reviews": 2456,
+      "thumbnail": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800&h=450&fit=crop",
+      "category": "Web Development",
+      "level": "Beginner to Advanced",
+      "duration": "48 hours",
+      "students": 12450,
+      "description": "Master HTML, CSS, JavaScript, React, Node.js, and MongoDB.",
+      "whatYouWillLearn": [
+        "Build responsive websites",
+        "Full-stack development"
+      ],
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Introduction to Web Development",
+          "duration": "12:45",
+          "videoUrl": "videos/sample-video-1.mp4",
+          "isCompleted": false
+        },
+        {
+          "id": 2,
+          "title": "HTML5 Fundamentals",
+          "duration": "28:30",
+          "videoUrl": "videos/sample-video-1.mp4",
+          "isCompleted": false
+        },
+        {
+          "id": 3,
+          "title": "Advanced CSS & Flexbox",
+          "duration": "35:20",
+          "videoUrl": "videos/sample-video-1.mp4",
+          "isCompleted": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Python for Data Science and Machine Learning",
+      "instructor": "Prof. Chioma Eze",
+      "instructorAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop&crop=face",
+      "price": 14900,
+      "rating": 4.9,
+      "reviews": 1892,
+      "thumbnail": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=450&fit=crop",
+      "category": "Data Science",
+      "level": "Intermediate",
+      "duration": "52 hours",
+      "students": 8730,
+      "description": "Master Python, Pandas, NumPy, Matplotlib, and Scikit-learn.",
+      "whatYouWillLearn": [
+        "Python Programming",
+        "Data Analysis",
+        "Machine Learning",
+        "Real Projects"
+      ],
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Python Basics",
+          "duration": "45:10",
+          "videoUrl": "videos/sample-video-1.mp4",
+          "isCompleted": false
+        },
+        {
+          "id": 2,
+          "title": "Data Manipulation with Pandas",
+          "duration": "51:25",
+          "videoUrl": "videos/sample-video-1.mp4",
+          "isCompleted": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "UI/UX Design Masterclass with Figma",
+      "instructor": "Aisha Bello",
+      "instructorAvatar": "https://images.unsplash.com/photo-1580489944761-09be1ec59862?w=400&h=400&fit=crop&crop=face",
+      "price": 8900,
+      "rating": 4.7,
+      "reviews": 1345,
+      "thumbnail": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&h=450&fit=crop",
+      "category": "Design",
+      "level": "Advanced",
+      "duration": "36 hours",
+      "students": 6720,
+      "description": "Learn modern UI/UX design principles using Figma.",
+      "whatYouWillLearn": [
+        "Figma Mastery",
+        "User Research",
+        "Prototyping",
+        "Design Systems"
+      ],
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Introduction to UI/UX",
+          "duration": "22:15",
+          "videoUrl": "videos/sample-video-1.mp4",
+          "isCompleted": false
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Digital Marketing 2026 - Complete Course",
+      "instructor": "Emmanuel Okoro",
+      "instructorAvatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face",
+      "price": 10900,
+      "rating": 4.6,
+      "reviews": 987,
+      "thumbnail": "https://images.unsplash.com/photo-1557804506-669a67965ba0?w=800&h=450&fit=crop",
+      "category": "Marketing",
+      "level": "All Levels",
+      "duration": "41 hours",
+      "students": 5430,
+      "description": "Master SEO, Social Media, Google Ads, and Content Marketing.",
+      "whatYouWillLearn": [
+        "SEO",
+        "Social Media Marketing",
+        "Google Ads",
+        "Analytics"
+      ],
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Digital Marketing Fundamentals",
+          "duration": "30:00",
+          "videoUrl": "videos/sample-video-1.mp4",
+          "isCompleted": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Machine Learning A-Z with Python",
+      "instructor": "Dr. Fatima Yusuf",
+      "instructorAvatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop&crop=face",
+      "price": 15900,
+      "rating": 4.9,
+      "reviews": 2156,
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbUbvuG-wJiEtvLirgFu-zmVnfeF5Pk4wIDA&s?w=400&h=400&fit=crop&crop=face",
+      "category": "Data Science",
+      "level": "Intermediate",
+      "duration": "55 hours",
+      "students": 4120,
+      "description": "From basics to advanced machine learning algorithms.",
+      "whatYouWillLearn": [
+        "Supervised Learning",
+        "Deep Learning",
+        "Model Deployment"
+      ],
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Introduction to ML",
+          "duration": "40:20",
+          "videoUrl": "videos/sample-video-1.mp4",
+          "isCompleted": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "React & Next.js Full Stack Development",
+      "instructor": "Tunde Adeyemi",
+      "instructorAvatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop&crop=face",
+      "price": 13500,
+      "rating": 4.8,
+      "reviews": 1789,
+      "thumbnail": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800&h=450&fit=crop",
+      "category": "Web Development",
+      "level": "Advanced",
+      "duration": "38 hours",
+      "students": 6890,
+      "description": "Build modern web apps with React and Next.js.",
+      "whatYouWillLearn": [
+        "React Hooks",
+        "Next.js 15",
+        "API Integration",
+        "Deployment"
+      ],
+      "lessons": [
+        {
+          "id": 1,
+          "title": "React Fundamentals",
+          "duration": "35:10",
+          "videoUrl": "videos/sample-video-1.mp4",
+          "isCompleted": false
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Flutter & Dart - Mobile App Development",
+      "instructor": "Zainab Musa",
+      "instructorAvatar": "https://images.unsplash.com/photo-1580489944761-09be1ec59862?w=400&h=400&fit=crop&crop=face",
+      "price": 11900,
+      "rating": 4.7,
+      "reviews": 1245,
+      "thumbnail": "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=800&h=450&fit=crop",
+      "category": "Mobile Development",
+      "level": "Beginner to Advanced",
+      "duration": "45 hours",
+      "students": 3920,
+      "description": "Build beautiful cross-platform mobile apps.",
+      "whatYouWillLearn": [
+        "Flutter UI",
+        "State Management",
+        "Firebase"
+      ],
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Flutter Basics",
+          "duration": "28:45",
+          "videoUrl": "videos/sample-video-1.mp4",
+          "isCompleted": false
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Graphic Design Masterclass - Photoshop & Illustrator",
+      "instructor": "Chinedu Okeke",
+      "instructorAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+      "price": 9500,
+      "rating": 4.6,
+      "reviews": 876,
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXJuCVHMZ4KZSQkhiSyBnEWP1snXhKSXfoZw&s?w=800&h=450&fit=crop",
+      "category": "Design",
+      "level": "All Levels",
+      "duration": "32 hours",
+      "students": 5210,
+      "description": "Professional graphic design skills.",
+      "whatYouWillLearn": [
+        "Photoshop",
+        "Illustrator",
+        "Branding"
+      ],
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Photoshop Fundamentals",
+          "duration": "33:20",
+          "videoUrl": "videos/sample-video-1.mp4",
+          "isCompleted": false
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Cybersecurity Complete Course 2026",
+      "instructor": "Dr. Ibrahim Lawal",
+      "instructorAvatar": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=400&fit=crop&crop=face",
+      "price": 13900,
+      "rating": 4.8,
+      "reviews": 1023,
+      "thumbnail": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&h=450&fit=crop",
+      "category": "Cybersecurity",
+      "level": "Intermediate",
+      "duration": "47 hours",
+      "students": 2890,
+      "description": "Learn ethical hacking, network security, and more.",
+      "whatYouWillLearn": [
+        "Ethical Hacking",
+        "Network Security",
+        "Penetration Testing"
+      ],
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Introduction to Cybersecurity",
+          "duration": "25:30",
+          "videoUrl": "videos/sample-video-1.mp4",
+          "isCompleted": false
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "AWS Cloud Computing Certification",
+      "instructor": "Oluwaseun Adebayo",
+      "instructorAvatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop&crop=face",
+      "price": 16900,
+      "rating": 4.9,
+      "reviews": 756,
+      "thumbnail": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=450&fit=crop",
+      "category": "Cloud Computing",
+      "level": "Advanced",
+      "duration": "50 hours",
+      "students": 3140,
+      "description": "Master Amazon Web Services from beginner to expert.",
+      "whatYouWillLearn": [
+        "AWS Services",
+        "Cloud Architecture",
+        "Security"
+      ],
+      "lessons": [
+        {
+          "id": 1,
+          "title": "AWS Fundamentals",
+          "duration": "40:15",
+          "videoUrl": "videos/sample-video-1.mp4",
+          "isCompleted": false
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Prompt Engineering & Generative AI",
+      "instructor": "Dr. Ngozi Okonkwo",
+      "instructorAvatar": "https://images.unsplash.com/photo-1580489944761-09be1ec59862?w=400&h=400&fit=crop&crop=face",
+      "price": 7900,
+      "rating": 4.7,
+      "reviews": 2341,
+      "thumbnail": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=450&fit=crop",
+      "category": "Artificial Intelligence",
+      "level": "Beginner",
+      "duration": "18 hours",
+      "students": 9870,
+      "description": "Master ChatGPT, Midjourney, and AI tools.",
+      "whatYouWillLearn": [
+        "Prompt Engineering",
+        "AI Tools",
+        "Automation"
+      ],
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Introduction to Generative AI",
+          "duration": "15:45",
+          "videoUrl": "videos/sample-video-1.mp4",
+          "isCompleted": false
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Photography Masterclass",
+      "instructor": "Victor Nwosu",
+      "instructorAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+      "price": 8500,
+      "rating": 4.5,
+      "reviews": 654,
+      "thumbnail": "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=800&h=450&fit=crop",
+      "category": "Photography",
+      "level": "All Levels",
+      "duration": "28 hours",
+      "students": 4320,
+      "description": "Professional photography skills and editing.",
+      "whatYouWillLearn": [
+        "Camera Settings",
+        "Lighting",
+        "Photo Editing"
+      ],
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Photography Basics",
+          "duration": "18:30",
+          "videoUrl": "videos/sample-video-1.mp4",
+          "isCompleted": false
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Business Analysis & Project Management",
+      "instructor": "Funke Adeola",
+      "instructorAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop&crop=face",
+      "price": 9900,
+      "rating": 4.6,
+      "reviews": 1123,
+      "thumbnail": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=450&fit=crop",
+      "category": "Business",
+      "level": "Intermediate",
+      "duration": "35 hours",
+      "students": 2780,
+      "description": "Become a certified Business Analyst.",
+      "whatYouWillLearn": [
+        "Requirements Gathering",
+        "Agile & Scrum",
+        "Stakeholder Management"
+      ],
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Business Analysis Fundamentals",
+          "duration": "27:50",
+          "videoUrl": "videos/sample-video-1.mp4",
+          "isCompleted": false
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Music Production with Ableton Live",
+      "instructor": "Segun Okafor",
+      "instructorAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+      "price": 10500,
+      "rating": 4.8,
+      "reviews": 543,
+      "thumbnail": "https://images.unsplash.com/photo-1511376777868-611b54f68947?w=800&h=450&fit=crop",
+      "category": "Music",
+      "level": "Beginner to Advanced",
+      "duration": "40 hours",
+      "students": 1670,
+      "description": "Professional music production skills.",
+      "whatYouWillLearn": [
+        "Beat Making",
+        "Mixing & Mastering"
+      ],
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Introduction to Music Production",
+          "duration": "22:10",
+          "videoUrl": "videos/sample-video-1.mp4",
+          "isCompleted": false
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Personal Finance & Wealth Building",
+      "instructor": "Mr. Olumide Johnson",
+      "instructorAvatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face",
+      "price": 6900,
+      "rating": 4.7,
+      "reviews": 2345,
+      "thumbnail": "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=800&h=450&fit=crop",
+      "category": "Personal Development",
+      "level": "Beginner",
+      "duration": "22 hours",
+      "students": 7650,
+      "description": "Master money management and wealth creation.",
+      "whatYouWillLearn": [
+        "Budgeting",
+        "Investing",
+        "Financial Freedom"
+      ],
+      "lessons": [
+        {
+          "id": 1,
+          "title": "Financial Mindset",
+          "duration": "19:40",
+          "videoUrl": "videos/sample-video-1.mp4",
+          "isCompleted": false
+        }
+      ]
+    },
+   {
+      "id": 16,
+      "title": "Node.js & Express Mastery",
+      "instructor": "Engr. Bolaji Adeyemi",
+      "instructorAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+      "price": 12500,
+      "rating": 4.8,
+      "reviews": 1345,
+      "thumbnail": "https://images.ctfassets.net/aq13lwl6616q/7cS8gBoWulxkWNWEm0FspJ/c7eb42dd82e27279307f8b9fc9b136fa/nodejs_cover_photo_smaller_size.png?w=800&h=450&fit=crop",
+      "category": "Web Development",
+      "level": "Intermediate",
+      "duration": "42 hours",
+      "students": 5670,
+      "description": "Build scalable backend applications with Node.js and Express.",
+      "whatYouWillLearn": ["REST APIs", "Authentication", "Database Integration"],
+      "lessons": [
+        {"id":1,"title":"Node.js Fundamentals","duration":"25:30","videoUrl":"videos/sample-video-1.mp4","isCompleted":false},
+        {"id":2,"title":"Express Router & Middleware","duration":"31:45","videoUrl":"videos/sample-video-2.mp4","isCompleted":false}
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Advanced React with TypeScript",
+      "instructor": "Dr. Ifeoma Nwosu",
+      "instructorAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop&crop=face",
+      "price": 13900,
+      "rating": 4.9,
+      "reviews": 987,
+      "thumbnail": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800&h=450&fit=crop",
+      "category": "Web Development",
+      "level": "Advanced",
+      "duration": "38 hours",
+      "students": 4320,
+      "description": "Master modern React development with TypeScript.",
+      "whatYouWillLearn": ["TypeScript", "Hooks", "State Management", "Testing"],
+      "lessons": [
+        {"id":1,"title":"TypeScript with React","duration":"28:15","videoUrl":"videos/sample-video-1.mp4","isCompleted":false}
+      ]
+    },
+      {
+        "id": 18,
+        "title": "Data Visualization with D3.js",
+        "instructor": "Prof. Chukwuemeka Eze",
+        "instructorAvatar": "https://images.unsplash.com/photo-1580489944761-09be1ec59862?w=400&h=400&fit=crop&crop=face",
+        "price": 9900,
+        "rating": 4.7,
+        "reviews": 654,
+        "thumbnail": "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=800&h=450&fit=crop",
+        "category": "Data Science",
+        "level": "Intermediate",
+        "duration": "30 hours",
+        "students": 3210,
+        "description": "Create stunning data visualizations with D3.js.",
+        "whatYouWillLearn": ["D3.js Basics", "Interactive Charts", "Data Binding"],
+        "lessons": [
+          {"id":1,"title":"Getting Started with D3.js","duration":"20:45","videoUrl":"videos/sample-video-1.mp4","isCompleted":false}
+        ]
+      },
+      {
+        "id": 19,
+        "title": "Kubernetes for Developers",
+        "instructor": "Engr. Akinwale Adeyemi",
+        "instructorAvatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop&crop=face",
+        "price": 14900,
+        "rating": 4.8,
+        "reviews": 432,
+        "thumbnail": "https://images.unsplash.com/photo-1557804506-669a67965ba0?w=800&h=450&fit=crop",
+        "category": "Cloud Computing",
+        "level": "Advanced",
+        "duration": "40 hours",
+        "students": 2100,
+        "description": "Master Kubernetes for container orchestration.",
+        "whatYouWillLearn": ["Kubernetes Basics", "Deployment", "Scaling"],
+        "lessons": [
+          {"id":1,"title":"Introduction to Kubernetes","duration":"30:20","videoUrl":"videos/sample-video-1.mp4","isCompleted":false}
+        ]
+      },
+      {
+        "id": 20,
+        "title": "AI-Powered Chatbot Development",
+        "instructor": "Dr. Aisha Bello",
+        "instructorAvatar": "https://images.unsplash.com/photo-1580489944761-09be1ec59862?w=400&h=400&fit=crop&crop=face",
+        "price": 12900,
+        "rating": 4.9,
+        "reviews": 765,
+        "thumbnail": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=450&fit=crop",
+        "category": "Artificial Intelligence",
+        "level": "Intermediate",
+        "duration": "35 hours",
+        "students": 1980,
+        "description": "Build intelligent chatbots with AI technologies.",
+        "whatYouWillLearn": ["Chatbot Design", "NLP", "AI Integration"],
+        "lessons": [
+          {"id":1,"title":"Chatbot Fundamentals","duration":"25:30","videoUrl":"videos/sample-video-1.mp4","isCompleted":false}
+        ]
+      },
+      {
+        "id": 21,
+        "title": "Ethical Hacking & Penetration Testing",
+        "instructor": "Dr. Ibrahim Lawal",
+        "instructorAvatar": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=400&fit=crop&crop=face",
+        "price": 13900,
+        "rating": 4.8,
+        "reviews": 1023,
+        "thumbnail": "https://images.unsplash.com/photo-1557804506-669a67965ba0?w=800&h=450&fit=crop",
+        "category": "Cybersecurity",
+        "level": "Intermediate",
+        "duration": "47 hours",
+        "students": 2890,
+        "description": "Learn ethical hacking, network security, and more.",
+        "whatYouWillLearn": ["Ethical Hacking", "Network Security", "Penetration Testing"],
+        "lessons": [
+          {"id":1,"title":"Introduction to Cybersecurity","duration":"25:30","videoUrl":"videos/sample-video-1.mp4","isCompleted":false}
+        ]
+      },
+      {
+        "id": 22,
+        "title": "AWS Cloud Computing Certification",
+        "instructor": "Oluwaseun Adebayo",
+        "instructorAvatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop&crop=face",
+        "price": 16900,
+        "rating": 4.9,
+        "reviews": 756,
+        "thumbnail": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=450&fit=crop",
+        "category": "Cloud Computing",
+        "level": "Advanced",
+        "duration": "50 hours",
+        "students": 3140,
+        "description": "Master Amazon Web Services from beginner to expert.",
+        "whatYouWillLearn": ["AWS Services", "Cloud Architecture", "Security"],
+        "lessons": [
+          {"id":1,"title":"AWS Fundamentals","duration":"40:15","videoUrl":"videos/sample-video-1.mp4","isCompleted":false}
+        ]
+      },
+      {
+        "id": 23,
+        "title": "Prompt Engineering & Generative AI",
+        "instructor": "Dr. Ngozi Okonkwo",
+        "instructorAvatar": "https://images.unsplash.com/photo-1580489944761-09be1ec59862?w=400&h=400&fit=crop&crop=face",
+        "price": 7900,
+        "rating": 4.7,
+        "reviews": 2341,
+        "thumbnail": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=450&fit=crop",
+        "category": "Artificial Intelligence",
+        "level": "Beginner",
+        "duration": "18 hours",
+        "students": 9870,
+        "description": "Master ChatGPT, Midjourney, and AI tools.",
+        "whatYouWillLearn": ["Prompt Engineering", "AI Tools", "Automation"],
+        "lessons": [
+          {"id":1,"title":"Introduction to Generative AI","duration":"15:45","videoUrl":"videos/sample-video-1.mp4","isCompleted":false}
+        ]
+      },
+      {
+        "id": 24,
+        "title": "Photography Masterclass",
+        "instructor": "Victor Nwosu",
+        "instructorAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+        "price": 8500,
+        "rating": 4.5,
+        "reviews": 654,
+        "thumbnail": "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=800&h=450&fit=crop",
+        "category": "Photography",
+        "level": "All Levels",
+        "duration": "28 hours",
+        "students": 4320,
+        "description": "Professional photography skills and editing.",
+        "whatYouWillLearn": ["Camera Settings", "Lighting", "Photo Editing"],
+        "lessons": [
+          {"id":1,"title":"Photography Basics","duration":"18:30","videoUrl":"videos/sample-video-1.mp4","isCompleted":false}
+        ]
+      },
+      {
+        "id": 25,
+        "title": "Business Analysis & Project Management",
+        "instructor": "Funke Adeola",
+        "instructorAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop&crop=face",
+        "price": 9900,
+        "rating": 4.6,
+        "reviews": 1123,
+        "thumbnail": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=450&fit=crop",
+        "category": "Business",
+        "level": "Intermediate",
+        "duration": "35 hours",
+        "students": 2780,
+        "description": "Become a certified Business Analyst.",
+        "whatYouWillLearn": ["Requirements Gathering", "Agile & Scrum", "Stakeholder Management"],
+        "lessons": [
+          {"id":1,"title":"Business Analysis Fundamentals","duration":"27:50","videoUrl":"videos/sample-video-1.mp4","isCompleted":false}
+        ]
+      },
+      {
+        "id": 26,
+        "title": "Music Production with Ableton Live",
+        "instructor": "Segun Okafor",
+        "instructorAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+        "price": 10500,
+        "rating": 4.8,
+        "reviews": 543,
+        "thumbnail": "https://images.unsplash.com/photo-1511376777868-611b54f68947?w=800&h=450&fit=crop",
+        "category": "Music",
+        "level": "Beginner to Advanced",
+        "duration": "40 hours",
+        "students": 1670,
+        "description": "Professional music production skills.",
+        "whatYouWillLearn": ["Beat Making", "Mixing & Mastering"],
+        "lessons": [
+          {"id":1,"title":"Introduction to Music Production","duration":"22:10","videoUrl":"videos/sample-video-1.mp4","isCompleted":false}
+        ]
+      },
+      {
+        "id": 27,
+        "title": "Personal Finance & Wealth Building",
+        "instructor": "Mr. Olumide Johnson",
+        "instructorAvatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face",
+        "price": 6900,
+        "rating": 4.7,
+        "reviews": 2345,
+        "thumbnail": "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=800&h=450&fit=crop",
+        "category": "Personal Development",
+        "level": "Beginner",
+        "duration": "22 hours",
+        "students": 7650,
+        "description": "Master money management and wealth creation.",
+        "whatYouWillLearn": ["Budgeting", "Investing", "Financial Freedom"],
+        "lessons": [
+          {"id":1,"title":"Financial Mindset","duration":"19:40","videoUrl":"videos/sample-video-1.mp4","isCompleted":false}
+        ]
+      },
+      {
+        "id": 28,
+        "title": "Full Stack Development with MERN",
+        "instructor": "Dr. Adebayo Olawale",
+        "instructorAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+        "price": 12900,
+        "rating": 4.8,
+        "reviews": 2456,
+        "thumbnail": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800&h=450&fit=crop",
+        "category": "Web Development",
+        "level": "Beginner to Advanced",
+        "duration": "48 hours",
+        "students": 12450,
+        "description": "Master HTML, CSS, JavaScript, React, Node.js, and MongoDB.",
+        "whatYouWillLearn": ["Build responsive websites", "Full-stack development"],
+        "lessons": [
+          {"id":1,"title":"Introduction to Web Development","duration":"12:45","videoUrl":"videos/sample-video-1.mp4","isCompleted":false},
+          {"id":2,"title":"HTML5 Fundamentals","duration":"28:30","videoUrl":"videos/sample-video-2.mp4","isCompleted":false},
+          {"id":3,"title":"Advanced CSS & Flexbox","duration":"35:20","videoUrl":"videos/sample-video-1.mp4","isCompleted":false}
+        ]
+      },
+        {
+          "id": 29,
+          "title": "Python for Data Science and Machine Learning",
+          "instructor": "Prof. Chioma Eze",
+          "instructorAvatar": "https://images.unsplash.com/photo-1580489944761-09be1ec59862?w=400&h=400&fit=crop&crop=face",
+          "price": 14900,
+          "rating": 4.9,
+          "reviews": 1892,
+          "thumbnail": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=450&fit=crop",
+          "category": "Data Science",
+          "level": "Intermediate",
+          "duration": "52 hours",
+          "students": 8730,
+          "description": "Master Python, Pandas, NumPy, Matplotlib, and Scikit-learn.",
+          "whatYouWillLearn": ["Python Programming", "Data Analysis", "Machine Learning", "Real Projects"],
+          "lessons": [
+            {"id":1,"title":"Python Basics","duration":"45:10","videoUrl":"videos/sample-video-1.mp4","isCompleted":false},
+            {"id":2,"title":"Data Manipulation with Pandas","duration":"51:25","videoUrl":"videos/sample-video-1.mp4","isCompleted":false}
+          ]
+        },
+        {
+          "id": 30,
+          "title": "UI/UX Design Masterclass with Figma",
+          "instructor": "Aisha Bello",
+          "instructorAvatar": "https://images.unsplash.com/photo-1580489944761-09be1ec59862?w=400&h=400&fit=crop&crop=face",
+          "price": 8900,
+          "rating": 4.7,
+          "reviews": 1345,
+          "thumbnail": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&h=450&fit=crop",
+          "category": "Design",
+          "level": "Beginner to Advanced",
+          "duration": "36 hours",
+          "students": 6720,
+          "description": "Learn modern UI/UX design principles using Figma.",
+          "whatYouWillLearn": ["Figma Mastery", "User Research", "Prototyping", "Design Systems"],
+          "lessons": [
+            {"id":1,"title":"Introduction to UI/UX","duration":"22:15","videoUrl":"videos/sample-video-1.mp4","isCompleted":false}
+          ]
+        },
+          {
+            "id": 31,
+            "title": "Digital Marketing 2026 - Complete Course",
+            "instructor": "Emmanuel Okoro",
+            "instructorAvatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face",
+            "price": 10900,
+            "rating": 4.6,
+            "reviews": 987,
+            "thumbnail": "https://images.unsplash.com/photo-1557804506-669a67965ba0?w=800&h=450&fit=crop",
+            "category": "Marketing",
+            "level": "All Levels",
+            "duration": "41 hours",
+            "students": 5430,
+            "description": "Master SEO, Social Media, Google Ads, and Content Marketing.",
+            "whatYouWillLearn": ["SEO", "Social Media Marketing", "Google Ads", "Analytics"],
+            "lessons": [
+              {"id":1,"title":"Digital Marketing Fundamentals","duration":"30:00","videoUrl":"videos/sample-video-1.mp4","isCompleted":false}
+            ]
+          },
+          {
+            "id": 32,
+            "title": "Machine Learning A-Z with Python",
+            "instructor": "Dr. Fatima Yusuf",
+            "instructorAvatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop&crop=face",
+            "price": 15900,
+            "rating": 4.9,
+            "reviews": 2156,
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbUbvuG-wJiEtvLirgFu-zmVnfeF5Pk4wIDA&s?w=400&h=400&fit=crop&crop=face",
+            "category": "Data Science",
+            "level": "Intermediate",
+            "duration": "55 hours",
+            "students": 4120,
+            "description": "From basics to advanced machine learning algorithms.",
+            "whatYouWillLearn": ["Supervised Learning", "Deep Learning", "Model Deployment"],
+            "lessons": [
+              {"id":1,"title":"Introduction to ML","duration":"40:20","videoUrl":"videos/sample-video-1.mp4","isCompleted":false}
+            ]
+          },
+          {
+            "id": 33,
+            "title": "React & Next.js Full Stack Development",
+            "instructor": "Tunde Adeyemi",
+            "instructorAvatar": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=400&h=400&fit=crop&crop=face",
+            "price": 13500,
+            "rating": 4.8,
+            "reviews": 1789,
+            "thumbnail": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800&h=450&fit=crop",
+            "category": "Web Development",
+            "level": "Advanced",
+            "duration": "38 hours",
+            "students": 6890,
+            "description": "Build modern web apps with React and Next.js.",
+            "whatYouWillLearn": ["React Hooks", "Next.js 15", "API Integration", "Deployment"],
+            "lessons": [
+              {"id":1,"title":"React Fundamentals","duration":"35:10","videoUrl":"videos/sample-video-1.mp4","isCompleted":false}
+            ]
+          },
+          {
+            "id": 34,
+            "title": "Flutter & Dart - Mobile App Development",
+            "instructor": "Zainab Musa",
+            "instructorAvatar": "https://images.unsplash.com/photo-1580489944761-09be1ec59862?w=400&h=400&fit=crop&crop=face",
+            "price": 11900,
+            "rating": 4.7,
+            "reviews": 1245,
+            "thumbnail": "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=800&h=450&fit=crop",
+            "category": "Mobile Development",
+            "level": "Beginner to Advanced",
+            "duration": "45 hours",
+            "students": 3920,
+            "description": "Build beautiful cross-platform mobile apps.",
+            "whatYouWillLearn": ["Flutter UI", "State Management", "Firebase"],
+            "lessons": [
+              {"id":1,"title":"Flutter Basics","duration":"28:45","videoUrl":"videos/sample-video-1.mp4","isCompleted":false}
+            ]
+          }
+  ]
+}
